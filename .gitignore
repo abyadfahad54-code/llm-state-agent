@@ -1,0 +1,19 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# Local environment and editor state
+.venv/
+venv/
+.vscode/
+
+# Local experiment outputs and preliminary analysis
+/results/*.jsonl
+/gridworld_results.jsonl
+/pilot*.jsonl
+/all_scenarios_preliminary_analysis.xlsx
